@@ -81,6 +81,7 @@ Set `mode` when constructing a `Series` to choose how factors enter the prompt.
 
 ## Data sources
 
+We will continue to update this repository.
 For data and material requests, contact **Lu Liu** at
 [luliu2025@lzu.edu.cn](mailto:luliu2025@lzu.edu.cn). Third-party data remain
 subject to the providers' access conditions.
