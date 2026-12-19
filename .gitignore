@@ -1,0 +1,11 @@
+# Allow only reviewed files. Keep private datasets, credentials, local
+# environments, checkpoints and experiment logs outside version control.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/model.py
+!/data.py
+!/examples/
+!/examples/README.md
+!/examples/bicimad_sample.csv
